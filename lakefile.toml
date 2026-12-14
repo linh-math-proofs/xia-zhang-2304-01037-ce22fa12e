@@ -1,0 +1,53 @@
+name = "proof_ws"
+version = "0.1.0"
+defaultTargets = ["Defs", "Basic", "Bochert", "FiniteCases", "PowerAndAffine", "SmallSupport", "TwoTransitive", "UniversalTwoTrans", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Defs"
+roots = ["Defs"]
+
+[[lean_lib]]
+name = "Basic"
+roots = ["Basic"]
+
+[[lean_lib]]
+name = "Bochert"
+roots = ["Bochert"]
+
+[[lean_lib]]
+name = "FiniteCases"
+roots = ["FiniteCases"]
+
+[[lean_lib]]
+name = "PowerAndAffine"
+roots = ["PowerAndAffine"]
+
+[[lean_lib]]
+name = "SmallSupport"
+roots = ["SmallSupport"]
+
+[[lean_lib]]
+name = "TwoTransitive"
+roots = ["TwoTransitive"]
+
+[[lean_lib]]
+name = "UniversalTwoTrans"
+roots = ["UniversalTwoTrans"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
